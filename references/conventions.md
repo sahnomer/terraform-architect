@@ -69,7 +69,7 @@ Logs: retention set on every log group; ALB/CloudFront/VPC flow logs where compl
 3. `tflint --recursive`
 4. Security scan (trivy config / checkov)
 5. On PR: `terraform plan -out=plan.out`, post summary as a PR comment; optionally `infracost` diff and a
-   policy check (OPA/conftest, or this repo's `guardrail`) on `terraform show -json plan.out`
+   policy check (OPA/conftest or similar) on `terraform show -json plan.out`
 6. On merge to main: apply the **saved plan** per environment, prod behind a GitHub Environment with required
    reviewers
 7. Auth: `aws-actions/configure-aws-credentials` with OIDC → an IAM role per environment and per permission

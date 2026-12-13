@@ -101,8 +101,8 @@ Fix what it finds before presenting the result.
 
 Do **not** run `terraform plan` or `apply` against a real account on your own: plan needs credentials and
 reads the user's account, apply creates resources that cost money. Offer the exact commands instead and run
-them only when the user asks. If this repo's `guardrail` tool is available, suggest
-`terraform show -json plan.out > plan.json && guardrail scan plan.json` as a pre-apply check.
+them only when the user asks. If a policy-as-code tool is available (OPA/conftest or similar), suggest
+running it on `terraform show -json plan.out > plan.json` as a pre-apply check.
 
 Finish with: what was built (tree), the decision summary, the cost estimate, verification results
 (including skipped tools), the commands to deploy, and the destroy command for anything temporary.
