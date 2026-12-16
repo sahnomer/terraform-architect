@@ -48,3 +48,7 @@ scripts/verify.sh ./infra
 ```
 
 Requires `terraform` on the PATH. Nothing touches AWS: no backend, no credentials, no plan.
+
+## License
+
+[MIT](LICENSE)
