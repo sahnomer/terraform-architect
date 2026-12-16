@@ -49,6 +49,12 @@ scripts/verify.sh ./infra
 
 Requires `terraform` on the PATH. Nothing touches AWS: no backend, no credentials, no plan.
 
+## Status
+
+The scripts and references are usable today; `scripts/verify.sh` was checked against a deliberately
+insecure sample and against invalid HCL. The three eval cases in `evals/` are written but have **not been
+run yet**, so there is no measured score for the skill.
+
 ## License
 
 [MIT](LICENSE)
